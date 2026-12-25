@@ -1,0 +1,16 @@
+# Système
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Exports personnels (ne jamais versionner ses données)
+masari-export-*.json
+
+# Divers
+node_modules/
+*.log
