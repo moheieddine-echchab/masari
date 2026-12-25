@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masari — ton parcours d'apprentissage, à ton rythme</title>
+  <meta name="description" content="Masari est un suivi de progression générique et gratuit : crée tes parcours, découpe-les en compétences et étapes, coche-les, gagne de l'XP et tiens ton journal. 100 % local, sans compte.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/heatmap.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">🧭</span>
+        <div>
+          <strong>Masari</strong>
+          <span class="brand-sub">مساري · mon parcours</span>
+        </div>
+      </div>
+      <nav class="nav" aria-label="Navigation principale">
+        <button data-nav="dashboard">🏠 <span>Tableau de bord</span></button>
+        <button data-nav="tracks">🗺️ <span>Parcours</span></button>
+        <button data-nav="journal">📓 <span>Journal</span></button>
+        <button data-nav="stats">📈 <span>Statistiques</span></button>
+        <button data-nav="data">💾 <span>Données</span></button>
+      </nav>
+      <p class="sidebar-note">
+        100 % local : tes données restent dans ton navigateur.
+        Pense à exporter une sauvegarde JSON de temps en temps.
+      </p>
+    </aside>
+
+    <div class="content">
+      <header class="topbar">
+        <h1 id="view-title">Tableau de bord</h1>
+        <div id="header-stats" class="header-stats"></div>
+      </header>
+      <main id="view" class="view"></main>
+      <footer class="footer">
+        Masari — logiciel libre sous licence MIT. Aucun compte, aucun traçage,
+        aucune donnée envoyée : tout vit dans ton navigateur.
+      </footer>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:2rem">Masari a besoin de JavaScript pour fonctionner.</p></noscript>
+
+  <!-- Scripts classiques (pas de modules ES) : l'app marche aussi en file:// -->
+  <script src="js/utils.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/demo.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/import-export.js"></script>
+  <script src="js/render-dashboard.js"></script>
+  <script src="js/render-tracks.js"></script>
+  <script src="js/render-journal.js"></script>
+  <script src="js/render-stats.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
